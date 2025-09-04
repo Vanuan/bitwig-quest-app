@@ -50,7 +50,6 @@ export interface Skill {
 
   // What this skill enables
   unlocks: SkillId[]; // other skills this skill unlocks
-  enablesQuests: QuestId[]; // quests that require this skill
 
   // Learning Resources
   description_detailed: string;
@@ -739,7 +738,6 @@ export const SkillSchema = {
     "maxLevel",
     "prerequisites",
     "unlocks",
-    "enablesQuests",
     "description_detailed",
     "practiceIdeas",
     "realWorldApplications",
@@ -799,7 +797,6 @@ export const SkillSchema = {
       },
     },
     unlocks: { type: "array", items: { type: "string" } },
-    enablesQuests: { type: "array", items: { type: "string" } },
     description_detailed: { type: "string", minLength: 1 },
     practiceIdeas: { type: "array", items: { type: "string" }, minItems: 1 },
     realWorldApplications: {

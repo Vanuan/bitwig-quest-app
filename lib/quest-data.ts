@@ -69,7 +69,6 @@ export const skills: Record<SkillId, Skill> = {
     maxLevel: 3,
     prerequisites: [],
     unlocks: ["interface-navigation", "audio-routing"],
-    enablesQuests: ["interface-navigation", "recording-basics"],
     description_detailed:
       "Master the Linux audio stack from ALSA to PipeWire, optimize for real-time performance, and troubleshoot common issues.",
     practiceIdeas: [
@@ -126,7 +125,6 @@ export const skills: Record<SkillId, Skill> = {
       { skillId: "linux-audio-basics", minimumLevel: 1, required: true },
     ],
     unlocks: ["recording-techniques", "audio-editing", "workflow-optimization"],
-    enablesQuests: ["recording-basics", "editing-fundamentals"],
     description_detailed:
       "Navigate Bitwig's unique panel system efficiently, customize workspaces for different tasks, and master keyboard shortcuts for fluid operation.",
     practiceIdeas: [
@@ -196,7 +194,6 @@ export const skills: Record<SkillId, Skill> = {
       { skillId: "interface-navigation", minimumLevel: 1, required: true },
     ],
     unlocks: ["mixing-techniques", "live-performance", "creative-routing"],
-    enablesQuests: ["basic-effect-chains", "advanced-routing-quest"],
     description_detailed:
       "Master complex signal routing, set up send/return effects, implement parallel processing, and design multi-output instruments for advanced sound design and mixing.",
     practiceIdeas: [
@@ -253,7 +250,6 @@ export const skills: Record<SkillId, Skill> = {
       { skillId: "interface-navigation", minimumLevel: 1, required: true },
     ],
     unlocks: ["audio-editing", "vocal-recording"],
-    enablesQuests: ["recording-basics", "vocal-capture-mastery"],
     description_detailed:
       "Learn optimal gain staging, direct vs. software monitoring, microphone selection and placement, and efficient punch-in and comping workflows for both audio and MIDI.",
     practiceIdeas: [
@@ -306,7 +302,6 @@ export const skills: Record<SkillId, Skill> = {
       { skillId: "interface-navigation", minimumLevel: 1, required: true },
     ],
     unlocks: ["vocal-processing", "beat-slicing"],
-    enablesQuests: ["editing-fundamentals", "take-weaving"],
     description_detailed:
       "Utilize Bitwig's non-destructive editing tools to cut, crossfade, time-stretch, reverse, and quantize audio events, including comping and detailed clip manipulation.",
     practiceIdeas: [
@@ -375,7 +370,6 @@ export const skills: Record<SkillId, Skill> = {
       { skillId: "audio-routing", minimumLevel: 1, required: true },
     ],
     unlocks: ["synthesis-design", "granular-processing", "spectral-processing"],
-    enablesQuests: ["basic-effect-chains", "effects-wizardry"],
     description_detailed:
       "Learn to apply essential effects like EQ, compression, reverb, and delay effectively. Progress to parallel processing, creative modulation, and advanced effects like granular and spectral manipulation.",
     practiceIdeas: [
@@ -446,7 +440,6 @@ export const skills: Record<SkillId, Skill> = {
       { skillId: "effect-processing", minimumLevel: 2, required: true },
     ],
     unlocks: ["mastering-fundamentals", "advanced-stereo-imaging"],
-    enablesQuests: ["sonic-balance", "advanced-mixing-techniques"],
     description_detailed:
       "Learn the principles of gain staging, EQ, compression, and time-based effects to create clear, impactful, and balanced mixes. Includes bus processing, automation, and genre-specific considerations.",
     practiceIdeas: [
@@ -500,7 +493,6 @@ export const skills: Record<SkillId, Skill> = {
       { skillId: "interface-navigation", minimumLevel: 2, required: true },
     ],
     unlocks: ["preset-mastery", "live-performance-workflow"],
-    enablesQuests: ["song-architecture", "clip-launcher-mastery"], // Indirectly enabled
     description_detailed:
       "Develop habits and techniques to accelerate your music production. This includes setting up custom templates, mastering keybindings, utilizing macros, and efficient project organization.",
     practiceIdeas: [
@@ -553,7 +545,6 @@ export const skills: Record<SkillId, Skill> = {
       { skillId: "recording-techniques", minimumLevel: 2, required: true },
     ],
     unlocks: ["vocal-processing", "take-weaving"],
-    enablesQuests: ["vocal-capture-mastery", "vocal-chain-masterclass"],
     description_detailed:
       "Focus on the nuances of vocal recording, from choosing the right microphone and optimizing room acoustics to managing vocal sessions and advanced monitoring setups.",
     practiceIdeas: [
@@ -610,7 +601,6 @@ export const skills: Record<SkillId, Skill> = {
       { skillId: "effect-processing", minimumLevel: 2, required: true },
     ],
     unlocks: ["pitch-perfection", "vocal-synthesis"],
-    enablesQuests: ["vocal-chain-masterclass", "advanced-vocal-techniques"],
     description_detailed:
       "Master the use of EQ, compression, gates, de-essers, and auto-tuning specifically for vocals. Explore creative effects like harmony generation, vocoding, and advanced spatialization.",
     practiceIdeas: [
@@ -676,7 +666,6 @@ export const skills: Record<SkillId, Skill> = {
       { skillId: "effect-processing", minimumLevel: 2, required: true },
     ],
     unlocks: ["sound-design", "granular-processing"],
-    enablesQuests: ["grid-foundations", "synthesis-mastery"],
     description_detailed:
       "Explore subtractive, FM, wavetable, and granular synthesis within Bitwig's Grid. Learn to build custom instruments, effects, and complex modulation systems for unique sound creation.",
     practiceIdeas: [
@@ -729,7 +718,6 @@ export const skills: Record<SkillId, Skill> = {
       { skillId: "workflow-optimization", minimumLevel: 1, required: true },
     ],
     unlocks: ["sampling", "advanced-rhythm-design"],
-    enablesQuests: ["piano-roll-foundations", "beat-surgery"],
     description_detailed:
       "Learn to program drums using Bitwig's drum machine, create compelling grooves, apply beat slicing techniques, and even synthesize your own drum sounds from scratch.",
     practiceIdeas: [
@@ -786,7 +774,6 @@ export const skills: Record<SkillId, Skill> = {
       { skillId: "workflow-optimization", minimumLevel: 1, required: true },
     ],
     unlocks: ["sound-design", "mix-preparation"],
-    enablesQuests: ["song-architecture", "arrangement-masterclass"],
     description_detailed:
       "Learn to develop musical ideas into full song structures, manage track sections, use automation for dynamic shifts, and build compelling energy curves that captivate your audience.",
     practiceIdeas: [
@@ -841,7 +828,6 @@ export const skills: Record<SkillId, Skill> = {
       { skillId: "workflow-optimization", minimumLevel: 2, required: true },
     ],
     unlocks: ["dj-mixing", "looper-mastery"],
-    enablesQuests: ["clip-launcher-mastery", "realtime-fx-mastery"],
     description_detailed:
       "Master Bitwig's Clip Launcher for dynamic scene and clip triggering. Learn to use real-time effects, MIDI controllers, and improvisation techniques to create engaging live performances.",
     practiceIdeas: [
@@ -883,7 +869,7 @@ export const quests: Record<QuestId, Quest> = {
       },
       { skillId: "interface-navigation", experiencePoints: 50 }, // Secondary skill development
     ],
-    skillsRequired: [], // No skills needed for this foundation quest
+    skillsRequired: [],
     prerequisiteQuests: [],
     unlocksQuests: ["interface-navigation-quest", "recording-basics"],
     stages: [
@@ -1052,7 +1038,7 @@ sudo usermod -a -G audio $USER`,
       { skillId: "workflow-optimization", experiencePoints: 25 },
     ],
     skillsRequired: [
-      { skillId: "linux-audio-basics", minimumLevel: 1, required: true },
+      { skillId: "linux-audio-basics", minimumLevel: 2, required: true },
     ],
     prerequisiteQuests: ["linux-audio-setup"],
     unlocksQuests: ["recording-basics", "editing-fundamentals"],
@@ -1148,6 +1134,7 @@ Bitwig Studio breaks away from traditional DAW layouts with its flexible panel s
       { skillId: "audio-routing", experiencePoints: 50 },
     ],
     skillsRequired: [
+      { skillId: "linux-audio-basics", minimumLevel: 2, required: true },
       { skillId: "interface-navigation", minimumLevel: 1, required: true },
     ],
     prerequisiteQuests: ["interface-navigation-quest"],
@@ -1338,6 +1325,7 @@ Bitwig provides powerful tools for shaping your audio events.
       { skillId: "audio-routing", experiencePoints: 100 },
     ],
     skillsRequired: [
+      { skillId: "linux-audio-basics", minimumLevel: 1, required: true },
       { skillId: "recording-techniques", minimumLevel: 1, required: true },
       { skillId: "audio-editing", minimumLevel: 1, required: true },
     ],
@@ -1504,7 +1492,7 @@ How audio moves through your effect chains determines the final sound.
       { skillId: "audio-routing", experiencePoints: 75 },
     ],
     skillsRequired: [
-      { skillId: "basic-effect-chains", minimumLevel: 1, required: true }, // Ensure basic effects knowledge
+      { skillId: "effect-processing", minimumLevel: 1, required: true },
     ],
     prerequisiteQuests: ["basic-effect-chains"],
     unlocksQuests: ["synthesis-mastery", "effects-wizardry"],
@@ -1914,7 +1902,8 @@ Break audio into tiny grains and reconstruct it in impossible ways.
       { skillId: "recording-techniques", experiencePoints: 100 },
     ],
     skillsRequired: [
-      { skillId: "recording-techniques", minimumLevel: 1, required: true },
+      { skillId: "linux-audio-basics", minimumLevel: 2, required: true },
+      { skillId: "recording-techniques", minimumLevel: 2, required: true },
     ],
     prerequisiteQuests: ["basic-effect-chains"],
     unlocksQuests: [
@@ -2282,6 +2271,7 @@ Pitch correction tools can subtly enhance or dramatically alter vocal performanc
       { skillId: "workflow-optimization", experiencePoints: 50 },
     ],
     skillsRequired: [
+      { skillId: "linux-audio-basics", minimumLevel: 2, required: true },
       { skillId: "workflow-optimization", minimumLevel: 1, required: true },
     ],
     prerequisiteQuests: ["basic-effect-chains"],
